@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------- APP STATE
+# Config plus the run journal, which records every commit this tool created
+# (repo path, sha, date, message) so "Undo the last run" can find them again.
+.yapgit/
+
+# The same artefacts if YAPGIT_HOME is pointed somewhere else.
+runs/
+
+# ---------------------------------------------------------------- PYTHON
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build artefacts.
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tooling caches.
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# NOTE: uv.lock is deliberately NOT ignored. This is an application, not a
+# library, so the lockfile is committed to pin exact dependency versions.
+
+# ---------------------------------------------------------------- EDITORS & OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only agent settings; .claude/settings.json stays shareable.
+.claude/settings.local.json
